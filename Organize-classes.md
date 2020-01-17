@@ -1,15 +1,40 @@
 # PHP 함수
-* isset 
+* **isset** : 배열이 있는지 없는지 여부를 확인함.
+* **use** : 해당 클래스를 이 파일에 사용하겠다고 선언 
+* **sql_autoload_register("")** : 실행된 이후 클래스를 호출할 때 실행되는 함수, 문자열로 들어가기 때문에 "" 큰 따음표가 존재하지 않는다면 에러남.
+* **namespace** : 파일 경로를 호출하기 위해서 사용
+* **extract()** : 배열의 키값을 변수로 선언
+* **location** : 브라우저 객체
+* **getFullYear()** : ~년을 가져옴
+* **getfullMonth()** : ~달을 가져옴
+* **getFullDay()** : ~요일을 가져옴
+* **getFullDate()** : ~일을 가져옴
+* **unset()** : 이전 함수들을 지워버림
+* **fetch() : 한줄 결과값 가져옴
+* **hash()** : 복구가 불가능한 의미를 지님
+* **mb_strlen()** : 자릿수를 세어줌
+* **preg_match()** : 정규표현식 때 사용
+* **strtolower ** : 강제로 소문자로 변환
+* **define()** : 괄호 안에 순서대로 상수, 이름, 값(내용) 넣을 수 있는 상수 선언 함수
+* **explode** : 문자열을 분할함. 
 
 # 정규표현식
- . : 모든 문자<br>
- ^ : 문자의 시작<br>
- $ : 문자의 끝<br>
- [] : 
- []{} : 
+* **.** : 모든 문자 (줄바꿈\n 제외)
+* **^** : 문자의 시작
+* **$** : 문자의 끝
+* **?** : 0~1번만 반복
+* * : 0번 이상 반복
+* **()** 시작과 끝 의미  
+* **{}** : 반복되는 횟수 지정 ex) <b>[]{2,4}</b> : 2~4번 반복, <b>[]{2,}</b> : 2번 이상 무한 반복
+* \ : 특수문자 무시  
  
 # 기타
- \PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_OBJ // 객체를 가져옴 
+* **\PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_OBJ** // 객체를 가져옴 
+* **.c-day{$}*30** //div를 지닌 class = "c-day"가 1부터 30까지 생성된다.
+* **[]** // 자바스크립트에서는 [] = new Array 였지만, PHP에서는 array()라는 것을 사용한다.
+* **(string)(number)(object)(array)** // 형을 강제로 변형시킨다.
+* **PHP는 "." 점이라는 개념이 없다.**
+* 
 
 # 파일 구성 
 ### 📁 htdocs
@@ -17,10 +42,13 @@
     📄 css
     📄 js
     📄 image
+    ⚙ .htaccess
+    📄 index
+.htaccess는 URL 때문에 생성하였다. 
   #### 📁 src
     📁 App
       📄 DB
-      -Router
+      📄 Router
     📁 controller
       📄 MainController
       📄 MovieController
@@ -34,5 +62,10 @@
       📄 join
       📄 login
       📄 parti
-      📄schedule
-  📁
+      📄 schedule
+src는 서버 파일이며, App 안에 있는 Routor가 파일 경로를 읽어서 해석한다. 
+ #### 📄 autoload
+ #### 📄 helper
+모든 함수를 집어넣은 곳이 helper 공간이다. 각종 편의 함수들의 집합이다.
+ #### 📄 web
+사용할 페이지들의 집합(화면상 보여지는 웹 페이지)이며, Router랑 Controller 연결하는 역할이다. 
