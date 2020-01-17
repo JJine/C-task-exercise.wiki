@@ -14,7 +14,6 @@
 * **sql_autoload_register("")** : 실행된 이후 클래스를 호출할 때 실행되는 함수, 문자열로 들어가기 때문에 "" 큰 따음표가 존재하지 않는다면 에러남.
 * **namespace** : 파일 경로를 호출하기 위해서 사용
 * **extract()** : 배열의 키값을 변수로 선언
-* **location** : 브라우저 객체
 * **getFullYear()** : ~년을 가져옴
 * **getfullMonth()** : ~달을 가져옴
 * **getFullDay()** : ~요일을 가져옴
@@ -26,7 +25,8 @@
 * **preg_match()** : 정규표현식 때 사용
 * **strtolower** : 강제로 소문자로 변환
 * **define()** : 괄호 안에 순서대로 상수, 이름, 값(내용) 넣을 수 있는 상수 선언 함수
-* **explode** : 문자열을 분할
+* **explode()** : 문자열을 분할
+* **prepare()** : 실행할 SQL문을 준비하는 데 사용
 <br>
 
 # 정규표현식
@@ -44,8 +44,10 @@
 * **\PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_OBJ** // 객체를 가져옴 
 * **.c-day{$}*30*** //div를 지닌 class = "c-day"가 1부터 30까지 생성된다.
 * **[]** // 자바스크립트에서는 [] = new Array 였지만, PHP에서는 array()라는 것을 사용한다.
-* **(string)(number)(object)(array)** // 형을 강제로 변형시킨다.
+* **(string)(number)(object)(array)** // 형을 강제로 변형시킨다. 예로 object는 데이터 타입이다. 
 * **PHP는 "." 점이라는 개념이 없다.**
+* **location** : 브라우저 객체
+* 이중 밑줄(__)은 **매직 메소드**라고 부르며, 대표적인 예는 __construct()가 있다. construct는 자바스크립트에서도 클래스 생성자 역할을 맡고 있으며 PHP에서도 마찬가지다. 
 <br>
 
 # 파일 구성 
@@ -56,7 +58,7 @@
     📄 image
     ⚙ .htaccess
     📄 index
-.htaccess는 URL 때문에 생성하였다. ![](![lenna](https://upload.wikimedia.org/wikipedia/en/2/24/Lenna.png)  출처: https://poorman.tistory.com/345 [poorman])
+.htaccess는 URL 때문에 생성하였다. 
   #### 📁 src
     📁 App
       📄 DB
