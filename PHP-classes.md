@@ -9,7 +9,7 @@
 <br>
 
 # PHP 함수
-* **isset** : 배열이 있는지 없는지 여부를 확인함.
+* **isset()** : 배열이 있는지 없는지 여부를 확인함.
 * **use** : 해당 클래스를 이 파일에 사용하겠다고 선언 
 * **sql_autoload_register("")** : 실행된 이후 클래스를 호출할 때 실행되는 함수, 문자열로 들어가기 때문에 "" 큰 따음표가 존재하지 않는다면 에러남.
 * **namespace** : 파일 경로를 호출하기 위해서 사용
@@ -56,7 +56,7 @@
     📄 image
     ⚙ .htaccess
     📄 index
-.htaccess는 URL 때문에 생성하였다. 
+.htaccess는 URL 때문에 생성하였다. ![](![lenna](https://upload.wikimedia.org/wikipedia/en/2/24/Lenna.png)  출처: https://poorman.tistory.com/345 [poorman])
   #### 📁 src
     📁 App
       📄 DB
