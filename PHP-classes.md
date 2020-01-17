@@ -27,6 +27,10 @@
 * **define()** : 괄호 안에 순서대로 상수, 이름, 값(내용) 넣을 수 있는 상수 선언 함수
 * **explode()** : 문자열을 분할
 * **prepare()** : 실행할 SQL문을 준비하는 데 사용
+* **strtotime()** : 문자열을 지연시켜준다. 예를 들어 strtotime("2020-01-17 2:57:14") +10 => 10초 뒤에 된다.
+* **date()** : data()안에 **Y** : year, **m** : month, **d** : date, **i** : minute가 들어있다.
+* **json_encode() : 말그대로 json으로 인코딩을 하는 것
+
 <br>
 
 # 정규표현식
@@ -77,6 +81,7 @@
       📄 login
       📄 parti
       📄 schedule
+      📄 search
 src는 서버 파일이며, App 안에 있는 Routor가 파일 경로를 읽어서 해석한다. 
  #### 📄 autoload
  #### 📄 helper
