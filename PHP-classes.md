@@ -29,7 +29,7 @@
 * **prepare()** : 실행할 SQL문을 준비하는 데 사용
 * **strtotime()** : 문자열을 지연시켜준다. 예를 들어 strtotime("2020-01-17 2:57:14") +10 => 10초 뒤에 된다.
 * **date()** : data()안에 **Y** : year, **m** : month, **d** : date, **i** : minute가 들어있다.
-* **json_encode() : 말그대로 json으로 인코딩을 하는 것
+* **json_encode()** : 말그대로 json으로 인코딩을 하는 것
 
 <br>
 
