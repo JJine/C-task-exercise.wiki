@@ -35,7 +35,10 @@
 * **parent** : 부모 메소드를 호출하기 위해 쓰인다.
 * **session_start()** : GET 또는 POST 요청 통해 혹은 쿠키를 통해 전달되어 세션을 생성하거나 현재 세션을 다시 시작할 수 있다.
 * **include(), require() : 함수가 실행할 때마다 파일의 위치를 지정한다. 
-* **dirname()** : 부모 디렉토리를 가져온다.   
+* **dirname()** : 부모 디렉토리를 가져온다. 
+* **exeute()** : 준비된 문(prepare statement)을 실행하는 역할을 한다.
+* **filemtime()** : 파일 내용의 마지막 수정 시간을 가져온다.
+
 
 <br>
 
@@ -67,7 +70,9 @@
 <br>
 
 # 기타
+* **PDO**는 PHP Data Object의 약자다.
 * **\PDO::ATTR_DEFAULT_FETCH_MODE => \PDO::FETCH_OBJ** // 객체를 가져온다. 
+* **\PDO::ATTR_ERRMODE //PDO 객체가 에러를 처리하는 방식이다.
 * **.c-day{$}*30*** //div를 지닌 class = "c-day"가 1부터 30까지 생성된다.
 * **[]** // 자바스크립트에서는 [] = new Array 였지만, PHP에서는 array()라는 것을 사용한다.
 * **(string)(number)(object)(array)** // 형을 강제로 변형시킨다. 예로 object는 데이터 타입이다. 
